@@ -1,6 +1,6 @@
 # Firstlook handoff
 
-**Latest checkpoint:** Task 01 backend development is complete. See TASKS.md for the current eight-task sequence and verification results. The earlier blockers below describe the previous handoff; tests (4/4), lint, typecheck and production build now pass. Traffic and cost-efficiency findings, service contribution and median latency have been added. Wait for user approval before Task 02, which includes comprehensive backend testing and local workerd verification.
+**Latest checkpoint:** Tasks 01 and 02 are complete. See TASKS.md for current status. Nineteen unit tests, lint, typecheck, production build and nine local workerd HTTP scenarios passed. Traffic and cost-efficiency findings, service contribution and median latency have been added. The earlier blockers below describe the previous handoff. Wait for user approval before Task 03 (UI/UX design and design system).
 
 Resume in the Firstlook repository. Read AGENTS.md, FIRSTLOOK.md, README.md, and this file. RESOURCES.md holds UI research for a later phase. The GitHub remote is https://github.com/AmanSagar0607/firstlook. Transfer the current workspace or its diff if the receiving account only has GitHub access. Do not assume the local files are on the remote.
 

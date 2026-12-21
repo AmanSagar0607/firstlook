@@ -12,6 +12,7 @@ Use Node.js 22.19 or later and npm. Run `npm ci` once, then `npm run dev`.
 | `npm run build` | Build the Worker and Static Assets |
 | `npm run preview` | Run the built Worker locally with workerd |
 | `npm test` | Test data policies, metrics, findings, and the route contract |
+| `npm run test:workers` | Verify nine HTTP scenarios against the local production preview on port 4173 |
 | `npm run lint` and `npm run typecheck` | Check the backend source |
 | `npm run deploy` | Publish to Cloudflare after verification and explicit approval |
 
@@ -39,3 +40,5 @@ flowchart LR
 The backend uses Web APIs and a build-time JSON import. It requires no runtime filesystem access or account credentials for local checks. See [Cloudflare's Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/) and [Static Assets billing](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/).
 
 Codex audited the supplied data, compared hosting approaches, and implemented the backend with tests for user review.
+
+Backend verification (Task 02) passed 19 unit tests, lint, typecheck, production build, and nine local Workers HTTP scenarios. To repeat the HTTP checks, build the app, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`, then run `npm run test:workers` in a second terminal.

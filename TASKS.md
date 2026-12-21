@@ -4,9 +4,9 @@ Complete each task, report changes, decisions, checks and limitations, then wait
 
 | Task | Scope | Status |
 | --- | --- | --- |
-| 01 | Backend development: data contracts, validation, metrics, findings, filtered API | Complete; awaiting review |
-| 02 | Backend testing and verification: independent reference checks, edge cases, API and workerd smoke tests | Pending approval |
-| 03 | UI/UX design and design system | Pending |
+| 01 | Backend development: data contracts, validation, metrics, findings, filtered API | Complete; approved |
+| 02 | Backend testing and verification: independent reference checks, edge cases, API and workerd smoke tests | Complete; awaiting review |
+| 03 | UI/UX design and design system | Pending approval |
 | 04 | Frontend development | Pending |
 | 05 | Frontend and backend integration | Pending |
 | 06 | Security, performance and code review | Pending |
@@ -22,3 +22,12 @@ Read FIRSTLOOK.md and AGENTS.md before work. Use relevant skills only. Update th
 - Existing Vitest suite: 4/4 passed. ESLint, TypeScript and Worker production build passed with a supported Node 22 release.
 - Build emitted dependency sourcemap and dynamic import warnings. Live workerd HTTP checks, expanded edge-case testing and dependency audit review remain for Task 02 or Task 06.
 - User requested the eight-task sequence and approval gates. Frontend and deployment remain pending.
+
+## Task 02 checkpoint
+
+- 19/19 unit tests passed, covering all eight independently audited service totals, normalization, malformed fields, weighted denominators, missing observations, median p95 and finding thresholds.
+- Fixed comparison coverage disclosure for missing cost-only observations.
+- ESLint, strict TypeScript and Worker production build passed on Node 22.24.0.
+- Local workerd production preview returned expected results in nine HTTP scenarios (default, Search date filter, missing day, empty range, five invalid queries).
+- Verified overall requests 44,229,319, errors 167,518, rate 0.3787488%, recorded cost $16,713.25. Search Oct 24–30 returned 1,564,182 requests and 42,156 errors. Its top finding showed median daily p95 264 → 1,102 ms.
+- Dependency sourcemap and dynamic import warnings remain for Task 06. Remote deployment and static frontend assets await later checkpoints.

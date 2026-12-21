@@ -153,7 +153,8 @@ export function findings(rows: Observation[], days: string[], selected: Service[
     const b = summarize(after);
     const oldLatency = a.coverage.latency === 7 ? medianLatency(before) : null;
     const newLatency = b.coverage.latency === 7 ? medianLatency(after) : null;
-    if (a.coverage.errors < 7 || b.coverage.errors < 7 || oldLatency === null || newLatency === null) incomplete.push(service);
+    if (a.coverage.errors < 7 || b.coverage.errors < 7 || oldLatency === null || newLatency === null ||
+      a.coverage.cost < 7 || b.coverage.cost < 7) incomplete.push(service);
     const latency = change(oldLatency, newLatency, FINDING_THRESHOLDS.latency);
     const errorRate = a.coverage.errors === 7 && b.coverage.errors === 7 && a.errorRate !== null &&
       a.errorRate > 0 && b.errorRate !== null && b.errorRate >= a.errorRate * (1 + FINDING_THRESHOLDS.errorRate) && b.errorRate - a.errorRate >= FINDING_THRESHOLDS.errorRatePoints
