@@ -5,6 +5,8 @@
   "packageManager": "npm",
   "dependencies": {
     "@base-ui/react": "^1.10.0",
+    "@fontsource/geist": "^5.3.1",
+    "@fontsource/geist-mono": "^5.3.1",
     "@vinext/cloudflare": "^1.5.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.94.0",
