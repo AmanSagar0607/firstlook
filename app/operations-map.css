@@ -143,3 +143,33 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 @media (prefers-reduced-motion: reduce) {
   .map-node { transition: none; }
 }
+
+.shell:has(.dashboard-dock) { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+.dashboard-dock {
+  position: fixed;
+  z-index: 10;
+  left: 50%;
+  bottom: max(var(--space-5), env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  display: flex;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--surface-color);
+  color: var(--text-color);
+  box-shadow: 0 4px 18px #0003;
+}
+.dashboard-dock :is(a, button) {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding-inline: var(--space-3);
+  min-height: 44px;
+  border-radius: var(--radius-xs);
+  font-size: var(--size-md);
+  white-space: nowrap;
+}
+.dashboard-dock :is(a, button:not(:disabled)):hover { background: var(--subtle-color); }
+.dashboard-dock button:disabled { color: var(--muted-color); cursor: default; }
+#service-map, #performance-trends, #service-performance { scroll-margin-top: var(--space-5); }

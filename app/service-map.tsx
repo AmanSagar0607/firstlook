@@ -45,7 +45,7 @@ export function ServiceMap({ data, labels, selected, onSelect, onReset }: Props)
   });
   const priority = data.findings.items[0]?.service;
   return (
-    <section className="map-panel" aria-label="Service map">
+    <section id="service-map" className="map-panel" aria-label="Service map">
       <div className="map-heading">
         <div><div className="map-title"><Network size={18}/><h2>Service intelligence</h2></div><p>Observed region membership · select a service to investigate</p></div>
         <div className="map-legend"><span><Circle size={9} fill="currentColor"/> Observed service</span><span className="map-alert-label"><Circle size={9} fill="currentColor"/> Deterioration</span>{selected && <button className="map-reset" onClick={onReset}>All services <ArrowUpRight size={14}/></button>}</div>
