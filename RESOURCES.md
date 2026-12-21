@@ -71,7 +71,7 @@ Repeated URLs were consolidated. 'Secondary' means potentially useful inspiratio
 | [shadcn/ui](https://ui.shadcn.com/docs/components) | Preferred primitive source; select only needed components. |
 | [ReUI](https://reui.io/) / [components](https://reui.io/components) | Preferred secondary product-pattern resource. |
 | [Cult UI](https://www.cult-ui.com/) | Animated shadcn components; secondary, with no core dependency planned. |
-| [PanelUI](https://panelui.dev/) | Expo/React Native and web orientation; distinct from Panelo UI. Not selected for Next.js primitives. |
+| [PanelUI](https://panelui.dev/) | Separate Expo and [React web catalog](https://panelui.dev/docs/web). Web KPI Group and Stat are relevant; evaluate only needed source components once frontend development is approved. |
 | [Animate UI](https://animate-ui.com/) | Animated primitives for React UI systems; defer unless an interaction has a clear usability benefit. |
 | [Liqui Design](https://liqui.design/) | Liquid-glass React components; visual treatment conflicts with Firstlook's restrained, readable evidence presentation. |
 | [Opensource UI](https://opensourceui.in/) | React/Next.js copy-paste components; secondary source, inspect individual component fit. |

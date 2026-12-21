@@ -1,6 +1,6 @@
 # Firstlook handoff
 
-**Latest checkpoint:** Tasks 01 and 02 are complete. See TASKS.md for current status. Nineteen unit tests, lint, typecheck, production build and nine local workerd HTTP scenarios passed. Traffic and cost-efficiency findings, service contribution and median latency have been added. The earlier blockers below describe the previous handoff. Wait for user approval before Task 03 (UI/UX design and design system).
+**Latest checkpoint:** Tasks 01–03 are complete. See TASKS.md and DESIGN.md for current status and the proposed UI specification. Nineteen unit tests, lint, typecheck, production build and nine local workerd HTTP scenarios passed. Traffic and cost-efficiency findings, service contribution and median latency have been added. The earlier blockers below describe the previous handoff. Wait for user approval before Task 04 (frontend development). Panelo Pro code requires a license and public-submission reuse permission.
 
 Resume in the Firstlook repository. Read AGENTS.md, FIRSTLOOK.md, README.md, and this file. RESOURCES.md holds UI research for a later phase. The GitHub remote is https://github.com/AmanSagar0607/firstlook. Transfer the current workspace or its diff if the receiving account only has GitHub access. Do not assume the local files are on the remote.
 

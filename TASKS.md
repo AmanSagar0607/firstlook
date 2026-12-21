@@ -5,9 +5,9 @@ Complete each task, report changes, decisions, checks and limitations, then wait
 | Task | Scope | Status |
 | --- | --- | --- |
 | 01 | Backend development: data contracts, validation, metrics, findings, filtered API | Complete; approved |
-| 02 | Backend testing and verification: independent reference checks, edge cases, API and workerd smoke tests | Complete; awaiting review |
-| 03 | UI/UX design and design system | Pending approval |
-| 04 | Frontend development | Pending |
+| 02 | Backend testing and verification: independent reference checks, edge cases, API and workerd smoke tests | Complete; approved |
+| 03 | UI/UX design and design system | Complete; awaiting review |
+| 04 | Frontend development | Pending approval |
 | 05 | Frontend and backend integration | Pending |
 | 06 | Security, performance and code review | Pending |
 | 07 | Cloudflare deployment after explicit approval | Pending |
@@ -31,3 +31,9 @@ Read FIRSTLOOK.md and AGENTS.md before work. Use relevant skills only. Update th
 - Local workerd production preview returned expected results in nine HTTP scenarios (default, Search date filter, missing day, empty range, five invalid queries).
 - Verified overall requests 44,229,319, errors 167,518, rate 0.3787488%, recorded cost $16,713.25. Search Oct 24–30 returned 1,564,182 requests and 42,156 errors. Its top finding showed median daily p95 264 → 1,102 ms.
 - Dependency sourcemap and dynamic import warnings remain for Task 06. Remote deployment and static frontend assets await later checkpoints.
+
+## Task 03 checkpoint
+
+- Design specification in DESIGN.md maps desktop/mobile wireframes, semantic tokens, UI states, component choices and interactions to the verified API contract.
+- User requested Panelo table and overview dashboard components. Public table reference selected; Pro template requires a license and public-submission reuse permission. No component installation performed during design.
+- Design review checked all core user questions and API fields. Browser rendering and accessibility verification remain for Tasks 04–05.
