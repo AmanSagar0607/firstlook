@@ -173,3 +173,37 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .dashboard-dock :is(a, button:not(:disabled)):hover { background: var(--subtle-color); }
 .dashboard-dock button:disabled { color: var(--muted-color); cursor: default; }
 #service-map, #performance-trends, #service-performance { scroll-margin-top: var(--space-5); }
+.shell {
+  --comparison-amber: #a85a0a;
+  --change-ink: #874903;
+  padding-inline: 24px;
+}
+:root[data-theme="dark"] .shell {
+  --comparison-amber: #e5b477;
+  --change-ink: #f5c57d;
+}
+.shell .content { gap: 16px; }
+.shell .finding, .shell .map-panel { background: var(--surface-color); border-color: var(--border-color); color: var(--text-color); }
+.shell .finding :is(p, small, .comparison, strong span) { color: var(--muted-color); }
+.shell .finding :is(strong, .tag) { color: var(--text-color); }
+.shell .finding .tag { background: var(--subtle-color); border-color: var(--border-color); }
+.shell .finding .primary { background: var(--inverse-color); color: var(--inverse-text); }
+.shell .finding .attention, .shell .finding .change { color: var(--change-ink); background: var(--surface-color); border-color: currentColor; }
+.shell .finding.notice .attention { color: var(--text-color); }
+.change-value { color: var(--change-ink); font-weight: 650; }
+.service-link { text-align: left; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.services tr[aria-current="true"] td { background: var(--subtle-color); }
+.services .table-scroll { scrollbar-gutter: stable; }
+.skeleton { min-height: 144px; background: var(--subtle-color); border: 1px solid var(--border-color); border-radius: var(--radius-xs); }
+.skeleton.trends, .skeleton.services { min-height: 270px; }
+.skeleton.services { background: var(--subtle-color); }
+.shell :is(a, button, input, select, summary):focus-visible { outline: 2px solid var(--focus-color); outline-offset: 2px; }
+@media (max-width: 620px) {
+  .shell { padding-inline: 16px; }
+  .shell .content { grid-template-areas: "finding" "kpis" "trends" "services" "quality" "map"; }
+  .shell .reset { border: 0; background: transparent; padding-inline: 0; }
+  .shell .metric-tabs { flex-wrap: nowrap; overflow-x: auto; }
+  .shell .metric-tabs button { flex: none; white-space: nowrap; }
+  .services :is(th, td):first-child { position: sticky; left: 0; width: 136px; min-width: 136px; max-width: 136px; }
+  .services :is(th, td):nth-child(2) { position: sticky; left: 136px; min-width: 95px; z-index: 1; background: var(--surface-color); box-shadow: 4px 0 5px -5px var(--muted-color); }
+}

@@ -29,6 +29,16 @@ Use concrete labels such as “Weighted error rate” and “Region unavailable.
 
 ## QA checklist
 
+The Morning Brief keeps the portfolio comparison in place while a service is selected. The table uses the latest all-services response and labels its reporting period. Dates in the filter control the selected charts and metrics. The UI displays comparison medians and deltas only where the API supplied them.
+
+```mermaid
+flowchart LR
+  A[Morning Brief] -->|Select service| B[Same page with scoped metrics and chart]
+  B -->|Back to all services| A
+  A --> C[Portfolio comparison]
+  B --> C
+```
+
 - [x] Verify page width at 390px in the default dark theme.
 - [x] Select Search and verify scoped requests and the latency chart.
 - [ ] Check the light theme on phone and exercise reset from the map.
