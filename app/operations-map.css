@@ -207,3 +207,34 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .services :is(th, td):first-child { position: sticky; left: 0; width: 136px; min-width: 136px; max-width: 136px; }
   .services :is(th, td):nth-child(2) { position: sticky; left: 136px; min-width: 95px; z-index: 1; background: var(--surface-color); box-shadow: 4px 0 5px -5px var(--muted-color); }
 }
+
+/* The brief and its evidence share a work surface; the map is secondary. */
+:root:not([data-theme="dark"]) {
+  --canvas-color: #f7f7f5;
+  --surface-color: #fff;
+  --subtle-color: #f4f4f1;
+  --border-color: #deded8;
+  --grid-color: #e8e8e3;
+  --chart-color: #28644b;
+}
+.shell { max-width: 1440px; }
+.header-inner { max-width: 1440px; }
+.shell .content { grid-template-areas: "kpis kpis" "finding finding" "trends services" "quality quality" "map map"; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+.shell :is(.panel, .kpis, .finding, .map-panel) { border-radius: 6px; }
+.shell .finding-main { flex-direction: row; justify-content: space-between; align-items: center; }
+.shell .finding-evidence { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shell .finding-evidence div { border-color: var(--border-color); }
+.shell .finding-evidence small { color: var(--muted-color); }
+.shell .services table { min-width: 650px; }
+.shell .services td { padding-block: 9px; }
+.shell .services tr:not([aria-current="true"]) td { background: var(--surface-color); }
+.shell .services tr:not([aria-current="true"]):hover td { background: var(--subtle-color); }
+.shell .chart { height: 260px; }
+@media (max-width: 1100px) {
+  .shell .content { grid-template-areas: "finding" "kpis" "trends" "services" "quality" "map"; grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  .shell .finding-main { flex-direction: column; align-items: flex-start; }
+  .shell .finding-evidence { grid-template-columns: 1fr; }
+  .shell .chart { height: 210px; }
+}
