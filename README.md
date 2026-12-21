@@ -1,14 +1,17 @@
 # Firstlook
 
-Firstlook is a historical operations dashboard for comparing service usage and investigating deterioration. Phase 1 delivers the backend. The dashboard interface is scheduled after backend review.
+Firstlook is a historical operations dashboard for comparing service usage and investigating deterioration. It provides a working responsive morning brief, filtered KPIs, service comparison, trends, and data quality disclosures using the supplied JSON.
 
 ## Run locally
 
-Use Node.js 22.19 or later and npm. Run `npm ci` once, then `npm run dev`.
+Use Node.js 22.19 or later and npm. Run `npm ci --include=dev` once, then `npm run dev` (or `npm run dev:vinext`). The development server prints the localhost URL, normally port 5173. The same server runs the UI and API through the Cloudflare Vite plugin. No database, migrations, seeds, environment variables, or Cloudflare account credentials are required for local development.
+
+For this machine's older default Node version, the verified temporary command is `npm exec --yes --package=node@22 -c 'npm run dev:vinext -- --host 127.0.0.1 --port 4173 --strictPort'`.
 
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Local development with Vite and the Cloudflare plugin |
+| `npm run dev:vinext` | Alias for the same local development server |
 | `npm run build` | Build the Worker and Static Assets |
 | `npm run preview` | Run the built Worker locally with workerd |
 | `npm test` | Test data policies, metrics, findings, and the route contract |
@@ -42,3 +45,13 @@ The backend uses Web APIs and a build-time JSON import. It requires no runtime f
 Codex audited the supplied data, compared hosting approaches, and implemented the backend with tests for user review.
 
 Backend verification (Task 02) passed 19 unit tests, lint, typecheck, production build, and nine local Workers HTTP scenarios. To repeat the HTTP checks, build the app, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`, then run `npm run test:workers` in a second terminal.
+
+## Frontend and local readiness
+
+The dashboard uses React, Tailwind CSS, Lucide icons, native accessible filters, and Recharts. Panelo and PanelUI were visual references; no paid source or entire template is included. Browser verification covered desktop, tablet and mobile widths, Search investigation, service search, date filtering and reset. The dependency audit reported zero vulnerabilities after updating the transitive fflate dependency to 0.7.5. The build emits dependency sourcemap and dynamic-import warnings. Deployment is deferred at the user's request.
+
+## Submission draft
+
+- Built a decision-first operations dashboard that uses historical service data to highlight deterioration, compare service metrics, and disclose data quality limitations.
+- Used Codex to audit the data, plan the architecture, implement the backend and dashboard, and verify calculations and runtime behavior. Reviewed the work in checkpoints and changed hosting from Vercel to Cloudflare Workers.
+- With more time, confirm the ambiguous service identity and negative cost accounting policy with the data owner.

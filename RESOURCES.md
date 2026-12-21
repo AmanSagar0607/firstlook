@@ -105,6 +105,8 @@ Repeated URLs were consolidated. 'Secondary' means potentially useful inspiratio
 
 ## Product design guardrails
 
+[no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) — UI review reference for clear actions, scannable tables and responsive layouts. Applied its hierarchy and clipping checks during local review; no external skill installed.
+
 Use one visual system: calm neutral surfaces, strong typography, compact spacing, tabular numbers and restrained semantic color. Prioritize a readable finding, useful comparison and inspectable chart over decorative effects. Every visible control must work. Show historical dates, units, definitions and missing coverage. Pair chart evidence with text and a table; hover must not be the only way to understand a finding. Verify keyboard operation, contrast, responsive layouts and actual API behavior during implementation.
 
 Before copying a component, check its license/access terms, React/Tailwind compatibility, transitive dependencies, keyboard behavior and reduced-motion support. No purchases, registry setup or package installation were performed during this research.
