@@ -44,7 +44,7 @@ flowchart LR
 
 The backend uses Web APIs and a build-time JSON import. It requires no runtime filesystem access or account credentials for local checks. See [Cloudflare's Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/) and [Static Assets billing](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/).
 
-The production Worker was deployed from the validated build of commit `b5877f6` using Cloudflare's authenticated API and Static Assets upload session. Only the Worker and its assets were provisioned. For future CLI deployments, authenticate to the correct Cloudflare account and run `npm run deploy` after checks pass. The connected account's credentials were not stored in the repository.
+The production Worker was deployed from the validated build of commit `c351602` using Cloudflare's authenticated API and Static Assets upload session. Only the Worker and its assets were provisioned. For future CLI deployments, authenticate to the correct Cloudflare account and run `npm run deploy` after checks pass. The connected account's credentials were not stored in the repository.
 
 Codex audited the supplied data, compared hosting approaches, and implemented the backend with tests for user review.
 
