@@ -2,6 +2,8 @@
 
 Firstlook is a historical operations dashboard for comparing service usage and investigating deterioration. It provides a working responsive morning brief, filtered KPIs, service comparison, trends, and data quality disclosures using the supplied JSON.
 
+**Live dashboard:** https://firstlook.amansagar0307.workers.dev/
+
 ## Run locally
 
 Use Node.js 22.19 or later and npm. Run `npm ci --include=dev` once, then `npm run dev` (or `npm run dev:vinext`). The development server prints the localhost URL, normally port 5173. The same server runs the UI and API through the Cloudflare Vite plugin. No database, migrations, seeds, environment variables, or Cloudflare account credentials are required for local development.
@@ -42,6 +44,8 @@ flowchart LR
 
 The backend uses Web APIs and a build-time JSON import. It requires no runtime filesystem access or account credentials for local checks. See [Cloudflare's Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/) and [Static Assets billing](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/).
 
+The production Worker was deployed from the validated build of commit `b5877f6` using Cloudflare's authenticated API and Static Assets upload session. Only the Worker and its assets were provisioned. For future CLI deployments, authenticate to the correct Cloudflare account and run `npm run deploy` after checks pass. The connected account's credentials were not stored in the repository.
+
 Codex audited the supplied data, compared hosting approaches, and implemented the backend with tests for user review.
 
 Backend verification (Task 02) passed 19 unit tests, lint, typecheck, production build, and nine local Workers HTTP scenarios. To repeat the HTTP checks, build the app, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`, then run `npm run test:workers` in a second terminal.
@@ -49,6 +53,8 @@ Backend verification (Task 02) passed 19 unit tests, lint, typecheck, production
 ## Frontend and local readiness
 
 The dashboard uses React, Tailwind CSS, Lucide icons, native accessible date/service controls, Recharts and two MIT-licensed registry components: PanelUI Stat for KPI metrics and Panelo Base UI Input for table search. Free source and upstream license notices are preserved in `components/panelui` and `components/panelo-ui`. No paid template is included. Service comparison takes priority over the trend panel. Browser verification covered desktop, tablet and mobile widths, Search investigation, service search, date filtering and reset. The dependency audit reported zero vulnerabilities after updating the transitive fflate dependency to 0.7.5. The build emits dependency sourcemap and dynamic-import warnings.
+
+Production verification confirmed HTTP 200 for the page and API, full reference totals, Search date-filtered totals, HTTP 400 for an invalid service, and browser rendering and investigation behavior at desktop and mobile widths.
 
 ## Submission draft
 

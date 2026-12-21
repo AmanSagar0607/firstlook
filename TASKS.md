@@ -10,8 +10,8 @@ Complete each task, report changes, decisions, checks and limitations, then wait
 | 04 | Frontend development | Complete |
 | 05 | Frontend and backend integration | Complete |
 | 06 | Security, performance and code review | Complete (local scope) |
-| 07 | Cloudflare deployment after explicit approval | Approved; in progress |
-| 08 | Documentation and submission readiness | Local documentation complete |
+| 07 | Cloudflare deployment after explicit approval | Complete |
+| 08 | Documentation and submission readiness | Complete |
 
 Read FIRSTLOOK.md and AGENTS.md before work. Use relevant skills only. Update this table and the checkpoint results as work progresses.
 
@@ -51,3 +51,10 @@ Read FIRSTLOOK.md and AGENTS.md before work. Use relevant skills only. Update th
 - User requested free PanelUI and Panelo Base UI components. Verified registry contents, copied PanelUI Stat and Panelo Input, preserved upstream MIT licenses, and moved service comparison above trends. Kept Recharts to avoid a redundant chart engine and retained native date filters for accessible, reliable range input.
 - 19 tests, lint, typecheck, production build and nine local Workers HTTP scenarios passed; desktop and 390px mobile viewport verified after refinement.
 - User subsequently authorized public Cloudflare deployment after Git push.
+
+## Deployment and submission checkpoint
+
+- Pushed the verified UI refinement to public GitHub: https://github.com/AmanSagar0607/firstlook (build commit b5877f6).
+- Deployed the generated Worker and 13 Static Assets through Cloudflare's authenticated API. Live dashboard: https://firstlook.amansagar0307.workers.dev/.
+- Verified production page HTTP 200, API totals, Search date filtering, invalid service HTTP 400, browser-rendered eight service rows, Search investigation and mobile layout.
+- README includes live URL, local setup, API contract, data policies, third-party attribution, verification, and submission draft. No production database or additional services created.
