@@ -10,7 +10,7 @@ Complete each task, report changes, decisions, checks and limitations, then wait
 | 04 | Frontend development | Complete |
 | 05 | Frontend and backend integration | Complete |
 | 06 | Security, performance and code review | Complete (local scope) |
-| 07 | Cloudflare deployment after explicit approval | Deferred by user; local Worker verified |
+| 07 | Cloudflare deployment after explicit approval | Approved; in progress |
 | 08 | Documentation and submission readiness | Local documentation complete |
 
 Read FIRSTLOOK.md and AGENTS.md before work. Use relevant skills only. Update this table and the checkpoint results as work progresses.
@@ -45,3 +45,9 @@ Read FIRSTLOOK.md and AGENTS.md before work. Use relevant skills only. Update th
 - npm audit reports zero vulnerabilities following patched fflate override. Source uses validated query parameters, React text rendering, same-origin fetch and no credentials or persistence. Build emits framework sourcemap and import warnings.
 - User instructed local operation and no production deployment. No database or remote bindings required. README contains local commands and submission draft.
 - User supplied no-slop-ui reference for review; applied compact action hierarchy and removed redundant eyebrow label.
+
+## UI refinement
+
+- User requested free PanelUI and Panelo Base UI components. Verified registry contents, copied PanelUI Stat and Panelo Input, preserved upstream MIT licenses, and moved service comparison above trends. Kept Recharts to avoid a redundant chart engine and retained native date filters for accessible, reliable range input.
+- 19 tests, lint, typecheck, production build and nine local Workers HTTP scenarios passed; desktop and 390px mobile viewport verified after refinement.
+- User subsequently authorized public Cloudflare deployment after Git push.

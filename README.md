@@ -48,7 +48,7 @@ Backend verification (Task 02) passed 19 unit tests, lint, typecheck, production
 
 ## Frontend and local readiness
 
-The dashboard uses React, Tailwind CSS, Lucide icons, native accessible filters, and Recharts. Panelo and PanelUI were visual references; no paid source or entire template is included. Browser verification covered desktop, tablet and mobile widths, Search investigation, service search, date filtering and reset. The dependency audit reported zero vulnerabilities after updating the transitive fflate dependency to 0.7.5. The build emits dependency sourcemap and dynamic-import warnings. Deployment is deferred at the user's request.
+The dashboard uses React, Tailwind CSS, Lucide icons, native accessible date/service controls, Recharts and two MIT-licensed registry components: PanelUI Stat for KPI metrics and Panelo Base UI Input for table search. Free source and upstream license notices are preserved in `components/panelui` and `components/panelo-ui`. No paid template is included. Service comparison takes priority over the trend panel. Browser verification covered desktop, tablet and mobile widths, Search investigation, service search, date filtering and reset. The dependency audit reported zero vulnerabilities after updating the transitive fflate dependency to 0.7.5. The build emits dependency sourcemap and dynamic-import warnings.
 
 ## Submission draft
 

@@ -4,12 +4,16 @@
   "private": true,
   "packageManager": "npm",
   "dependencies": {
+    "@base-ui/react": "^1.10.0",
     "@vinext/cloudflare": "^1.5.1",
+    "clsx": "^2.1.1",
     "lucide-react": "^1.94.0",
     "react": "latest",
     "react-dom": "latest",
     "react-server-dom-webpack": "^19.3.1",
     "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3",
+    "tailwind-variants": "^4.1.0",
     "vinext": "^1.4.9"
   },
   "devDependencies": {
@@ -39,7 +43,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run --config vitest.config.ts",
     "test:workers": "node tests/workers-smoke.mjs",
-    "lint": "eslint app lib tests"
+    "lint": "eslint app components lib tests"
   },
   "engines": {
     "node": ">=22.19.0"
