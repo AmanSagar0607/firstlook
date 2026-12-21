@@ -9,3 +9,6 @@ next-env.d.ts
 .wrangler/
 *.tsbuildinfo
 /firstlook-scaffold/
+/.playwright-cli/
+/firstlook-mobile.png
+/firstlook-desktop.png
