@@ -1,5 +1,7 @@
 # Firstlook — Task 03 design specification
 
+Latest revision: monochrome light/dark console. Desktop groups the KPI strip, inverse priority finding and adjacent trend visualization, followed by compact sortable service comparison with relative error-rate bars. Mobile stacks the finding, KPIs, trends and table. PanelUI Web Stat and Table, Panelo Base UI Input, and the MIT-licensed Opensource UI segmented toggle implement the core interface. Existing API contracts and historical evidence are preserved.
+
 Status: Proposed design for user review. Implementation starts in Task 04 after approval. Values in wireframes are independently verified examples from the supplied historical dataset. The application must source all values from the API.
 
 ## Product experience

@@ -8,6 +8,7 @@
     "@vinext/cloudflare": "^1.5.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.94.0",
+    "panelui-web": "^0.22.0",
     "react": "latest",
     "react-dom": "latest",
     "react-server-dom-webpack": "^19.3.1",

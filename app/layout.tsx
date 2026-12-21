@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import "./globals.css";
+import "./console.css";
 
 export const metadata = {
   title: "Firstlook — Morning brief",
