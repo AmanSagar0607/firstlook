@@ -6,7 +6,7 @@ Help operations leads move from a historical service overview to an evidence-bas
 
 ## Tokens and foundations
 
-Use local Geist at 16px/24px and Geist Mono for metric values and region labels. Dense labels use 10–13px and section headings use 16.8px. Use the semantic surface, text, border, focus and attention tokens in `app/operations-map.css`. The light canvas uses the warm paper surface and dark mode uses the black base surface. The map uses a dark canvas in both themes. Use 4–18px spacing steps, 10–12px radii, and 200ms state transitions. Reduced motion must preserve all information.
+Use local Geist at 16px/24px and Geist Mono for metric values and region labels. Dense labels use 10–13px and section headings use 16.8px. Use the semantic surface, text, border, focus and attention tokens in `app/operations-map.css`. The light canvas uses the warm paper surface and dark mode uses the black base surface. The map must use theme-aligned surfaces, nodes and readable text in both light and dark modes. Use 4–18px spacing steps, 10–12px radii, and 200ms state transitions. Reduced motion must preserve all information.
 
 ## Component rules
 

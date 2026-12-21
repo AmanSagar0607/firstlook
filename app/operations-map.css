@@ -238,3 +238,27 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .shell .finding-evidence { grid-template-columns: 1fr; }
   .shell .chart { height: 210px; }
 }
+/* Theme-aligned shadcn portals and service intelligence surfaces. */
+:root { --map-surface:#ffffff; --map-raised:#f7f8f8; --map-border:#cdd4d7; --map-text:#171614; --map-muted:#555d62; --map-link-color:#617e89; --map-attention:#875007; --popover:var(--surface-color); --popover-foreground:var(--text-color); }
+:root[data-theme="dark"] { --map-surface:#0b1014; --map-raised:#151e24; --map-border:#3c515b; --map-text:#f2f5f7; --map-muted:#a5b6c0; --map-attention:#f5c57d; }
+.shell .map-panel { background:var(--map-surface);color:var(--map-text);border-color:var(--map-border); }
+.map-core strong { color:var(--map-text); }
+.map-node:hover,.map-node-selected { background:var(--map-raised); }
+.filter-trigger { display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:40px;padding:8px 12px;border:1px solid var(--border-color);border-radius:7px;background:var(--surface-color);color:var(--text-color);font:inherit;white-space:nowrap; }
+.filter-options,.filter-calendar { background:var(--surface-color);color:var(--text-color);border:1px solid var(--border-color);box-shadow:0 8px 24px #0002; }
+.filter-options [data-highlighted] { background:var(--subtle-color); }
+.filter-calendar { width:auto; }
+.filter-trigger:focus-visible,.filter-options [data-highlighted],.filter-calendar button:focus-visible { outline:2px solid var(--focus-color);outline-offset:2px; }
+/* Calendar owns its table geometry; dashboard table density must not leak in. */
+.filter-calendar [data-slot="calendar"] { width:252px; padding:0; --cell-size:36px; }
+.filter-calendar table { width:252px; min-width:0; border:0; border-collapse:collapse; table-layout:fixed; }
+.filter-calendar thead,.filter-calendar tbody { border:0; background:transparent; }
+.filter-calendar tr { display:flex; width:252px; margin:0; padding:0; border:0; background:transparent; }
+.filter-calendar th,.filter-calendar td { display:block; flex:0 0 36px; width:36px; height:36px; min-width:0; padding:0; border:0; border-radius:0; background:transparent; text-align:center; }
+.filter-calendar th { height:28px; line-height:28px; font-size:11px; color:var(--muted-color); }
+.filter-calendar td button { width:34px; height:34px; min-height:0; padding:0; border:0; border-radius:6px; font-size:12px; }
+.filter-calendar td button:hover { background:var(--subtle-color); }
+.filter-calendar td[data-selected="true"] button { background:var(--text-color);color:var(--surface-color); }
+.filter-calendar .rdp-outside { color:var(--muted-color);opacity:.65; }
+.filter-calendar .rdp-month_caption { height:36px; }
+.filter-calendar .rdp-nav button { width:32px;height:32px;padding:0; }

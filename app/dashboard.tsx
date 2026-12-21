@@ -8,6 +8,8 @@ import { Stat } from "panelui-web/stat";
 import { Table } from "panelui-web/table";
 import { Input } from "../components/panelo-ui/ui/input";
 import { SegmentedToggleButton } from "../components/opensource-ui/segmented-toggle-button";
+import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from "../components/ui/select";
+import { DatePicker } from "../components/ui/date-picker";
 import { ServiceMap } from "./service-map";
 import { DashboardDock } from "../components/opensource-ui/dashboard-dock";
 
@@ -129,9 +131,9 @@ export default function Dashboard() {
       <main className="shell">
         <div className="page-heading"><div><h1>Morning brief</h1><p className="subtle">Service usage and reliability</p></div>
           <div className="filters">
-            <div className="field"><label htmlFor="service">Service</label><div className="select-wrap"><select id="service" value={service} onChange={event => { setService(event.target.value);  }}><option value="">All services</option>{(data?.services ?? Object.keys(labels)).map(id => <option key={id} value={id}>{labels[id] ?? id}</option>)}</select><ChevronDown size={15}/></div></div>
-            <div className="field"><label htmlFor="from">From</label><input id="from" type="date" value={from || overview?.period.from || ""} onChange={event => setFrom(event.target.value)} placeholder="Start date"/></div>
-            <div className="field"><label htmlFor="to">To</label><input id="to" type="date" value={to || overview?.period.to || ""} onChange={event => setTo(event.target.value)}/></div>
+            <div className="field"><label htmlFor="service">Service</label><Select value={service} onValueChange={value => setService(value ?? "")} items={[{value:"",label:"All services"}, ...(data?.services ?? Object.keys(labels)).map(id => ({value:id,label:labels[id] ?? id}))]}><SelectTrigger id="service" className="filter-trigger"><SelectValue/></SelectTrigger><SelectContent className="filter-options"><SelectItem value="">All services</SelectItem>{(data?.services ?? Object.keys(labels)).map(id => <SelectItem key={id} value={id}>{labels[id] ?? id}</SelectItem>)}</SelectContent></Select></div>
+            <div className="field"><label htmlFor="from">From</label><DatePicker id="from" value={from || overview?.period.from || ""} onChange={setFrom}/></div>
+            <div className="field"><label htmlFor="to">To</label><DatePicker id="to" value={to || overview?.period.to || ""} onChange={setTo}/></div>
             <button className="reset" onClick={reset} aria-label="Reset filters"><RefreshCw size={15}/> Reset filters</button>
             {service && <button className="button" onClick={backToServices}>Back to all services</button>}
           </div>

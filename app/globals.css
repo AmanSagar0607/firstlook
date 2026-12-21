@@ -119,3 +119,18 @@ footer { display: flex; justify-content: space-between; color: #71717a; padding:
   .services table { min-width: 620px; } .services td:first-child, .services th:first-child { position: sticky; left: 0; background: white; z-index: 1; }
   .quality summary { padding: 15px; } footer { flex-direction: column; gap: 5px; }
 }
+@theme inline {
+  --color-background: var(--surface-color);
+  --color-foreground: var(--text-color);
+  --color-popover: var(--surface-color);
+  --color-popover-foreground: var(--text-color);
+  --color-muted: var(--subtle-color);
+  --color-muted-foreground: var(--muted-color);
+  --color-accent: var(--subtle-color);
+  --color-accent-foreground: var(--text-color);
+  --color-primary: var(--text-color);
+  --color-primary-foreground: var(--surface-color);
+  --color-border: var(--border-color);
+  --color-input: var(--border-color);
+  --color-ring: var(--focus-color);
+}

@@ -65,3 +65,11 @@ Read FIRSTLOOK.md and AGENTS.md before work. Use relevant skills only. Update th
 - Reorganized the overview into a dense KPI strip with side-by-side priority finding and trend, and sorted service rows by error rate. Relative error-rate bars use actual filtered metrics.
 - Clean production build passed lint, typecheck, 19 unit tests and 9 local Workers HTTP scenarios. Browser verified light/dark toggle, 390px mobile width and Search investigation. Interview preparation in INTERVIEW.md.
 - Pushed redesign commit c351602 and deployed its Worker and assets. Public browser rendered the new theme controls, verified KPI total and eight service rows; public API returned HTTP 200 with 44,229,319 requests.
+
+## Filter controls and map contrast
+
+- User requested shadcn service and date controls. Added Base UI Select and Calendar/Popover composition from the free shadcn Base Nova registry; reused existing Base UI primitives and added the calendar dependencies required by upstream source.
+- Kept ISO date-only filter values and existing API/analytics behavior. Fixed conflicting map surfaces and explicit portfolio value contrast in both themes.
+- Architecture and data flow remain as documented in the Mermaid diagram in DESIGN.md; this update changes presentation only. Verification recorded below after browser checks.
+
+- Verification passed: lint, strict TypeScript, 19 unit tests, production Worker build and nine local Workers HTTP scenarios. Browser confirmed keyboard service selection, Search Oct 24–30 total 1,564,182, reset, compact calendar, dark mode and 390px mobile popup layout. Existing framework sourcemap/import warnings remain.
